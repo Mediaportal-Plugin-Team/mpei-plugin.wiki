@@ -2,10 +2,12 @@
 # Labels Featured
 
 = Properties=
+
 {{{
 <id> is a extension guid with "-" replaced with "_" like 3664ae64_c5af_4084_baf0_7ecb57b89711
 EX: #mpei.3664ae64_c5af_4084_baf0_7ecb57b89711.haveupdate
 }}}
+
 {{{
 #mpei.<id>.haveupdate - true if the extension have new update
 #mpei.<id>.updatelog
@@ -44,6 +46,7 @@ The command can be :
 
 Ex: 
 Update a extension
+
 {{{
 <control>
   <description>MPEIUPDATE:3664ae64-c5af-4084-baf0-7ecb57b89711</description>
@@ -79,6 +82,7 @@ Properties in main window
 }}}
 
 Properties only for main site view 
+
 {{{
 #MPE.Selected.JustAded
 #MPE.Selected.Popular
